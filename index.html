@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>SIAKAD Terintegrasi — Universitas Muhammadiyah Maumere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============================================================ -->
+    <!-- VIEW 1: LANDING / PROFILE PAGE                                -->
+    <!-- ============================================================ -->
+    <div id="view-landing" class="view active">
+      <div class="nav">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div>
+            <div class="brand-name">SIAKAD Terintegrasi</div>
+            <div class="brand-sub">Univ. Muhammadiyah Maumere</div>
+          </div>
+        </div>
+        <button class="nav-cta" onclick="goTo('view-login')">Masuk ke Sistem</button>
+      </div>
+
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Prototipe · Kelompok 1 · Rekayasa Perangkat Lunak</div>
+          <h1>Satu platform untuk <em>seluruh</em> proses akademik kampus.</h1>
+          <p class="lede">
+            KRS, KHS, jadwal kuliah, presensi, dan pembayaran UKT — yang selama
+            ini tersebar di kertas dan sistem terpisah — disatukan dalam satu
+            Sistem Informasi Akademik yang dibangun dengan metode Waterfall.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="goTo('view-login')">Coba Prototipe →</button>
+            <button
+              class="btn-ghost"
+              onclick="document.getElementById('anchor-masalah').scrollIntoView({ behavior: 'smooth' })"
+            >
+              Lihat Latar Belakang
+            </button>
+          </div>
+        </div>
+        <div class="falls">
+          <div class="fall-step gold">
+            <div class="n">01 — Requirements</div>
+            <div class="t">Analisis kebutuhan pengguna</div>
+          </div>
+          <div class="fall-step">
+            <div class="n">02 — Design</div>
+            <div class="t">Perancangan sistem &amp; basis data</div>
+          </div>
+          <div class="fall-step">
+            <div class="n">03 — Implementation</div>
+            <div class="t">Pengembangan modul KRS–UKT</div>
+          </div>
+          <div class="fall-step">
+            <div class="n">04 — Testing</div>
+            <div class="t">Pengujian tiap modul</div>
+          </div>
+          <div class="fall-step">
+            <div class="n">05 — Deployment</div>
+            <div class="t">Peluncuran satu semester</div>
+          </div>
+          <div class="fall-step">
+            <div class="n">06 — Maintenance</div>
+            <div class="t">Pemeliharaan berkelanjutan</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section" id="anchor-masalah">
+        <div class="section-head">
+          <div class="eyebrow">Latar Belakang</div>
+          <h2>Empat masalah yang mendorong pengembangan sistem ini</h2>
+          <p>
+            Proses akademik yang manual dan tidak terintegrasi membuat layanan
+            lambat, data rawan salah, dan pengawasan keuangan-akademik sulit
+            dilakukan.
+          </p>
+        </div>
+        <div class="problem-grid">
+          <div class="problem-card">
+            <div class="num">Masalah 01</div>
+            <h3>KRS masih manual</h3>
+            <p>Formulir kertas atau antre langsung ke bagian akademik memperlambat proses dan rawan salah input.</p>
+          </div>
+          <div class="problem-card">
+            <div class="num">Masalah 02</div>
+            <h3>Data tidak terintegrasi</h3>
+            <p>KHS, jadwal, presensi, dan UKT tersimpan terpisah — status pembayaran tidak sinkron dengan hak akses KRS.</p>
+          </div>
+          <div class="problem-card">
+            <div class="num">Masalah 03</div>
+            <h3>Presensi rawan manipulasi</h3>
+            <p>Absensi kertas sulit direkap dan berpotensi "titip absen".</p>
+          </div>
+          <div class="problem-card">
+            <div class="num">Masalah 04</div>
+            <h3>Verifikasi UKT lambat</h3>
+            <p>Tanpa pelaporan otomatis, staf keuangan mencocokkan bukti pembayaran secara manual.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="eyebrow">Pengguna Sistem</div>
+          <h2>Enam peran, satu pintu masuk</h2>
+          <p>
+            Setiap peran memiliki dashboard dan hak akses yang berbeda, sesuai
+            hasil analisis stakeholder pada laporan. Masuk melalui halaman
+            login untuk mencobanya.
+          </p>
+        </div>
+        <div class="role-select">
+          <div class="role-card">
+            <div class="role-icon">Mh</div>
+            <h3>Mahasiswa</h3>
+            <p>Isi KRS online, lihat KHS, jadwal, presensi, dan status UKT.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-icon">Ds</div>
+            <h3>Dosen</h3>
+            <p>Verifikasi KRS bimbingan, input nilai, kelola jadwal mengajar &amp; presensi.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-icon">Ak</div>
+            <h3>Staf Akademik (BAAK)</h3>
+            <p>Kelola data akademik, validasi KRS/KHS, hasilkan laporan akademik.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-icon">Ku</div>
+            <h3>Staf Keuangan</h3>
+            <p>Verifikasi pembayaran UKT dan sinkronkan status dengan akses KRS.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-icon">It</div>
+            <h3>Admin / IT Sistem</h3>
+            <p>Kelola hak akses pengguna, pemeliharaan sistem, dan backup data.</p>
+          </div>
+          <div class="role-card">
+            <div class="role-icon">Pm</div>
+            <h3>Pimpinan Universitas</h3>
+            <p>Lihat ringkasan laporan akademik dan keuangan untuk pengambilan keputusan.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="eyebrow">Fitur &amp; Prioritas</div>
+          <h2>Tujuh fitur inti, tiga di antaranya fondasi sistem</h2>
+          <p>
+            KRS Online, KHS, dan Pembayaran UKT dibangun lebih dahulu karena
+            modul lain bergantung pada data ketiganya.
+          </p>
+        </div>
+        <div class="feature-list">
+          <div class="feature-pill">
+            <span class="tag tag-tinggi">Prioritas Tinggi</span>
+            <h3>KRS Online</h3>
+            <p>Mahasiswa mengisi &amp; mengajukan KRS; dosen wali memverifikasi.</p>
+          </div>
+          <div class="feature-pill">
+            <span class="tag tag-tinggi">Prioritas Tinggi</span>
+            <h3>KHS (Kartu Hasil Studi)</h3>
+            <p>Hasil studi tiap semester berdasarkan nilai dari dosen.</p>
+          </div>
+          <div class="feature-pill">
+            <span class="tag tag-tinggi">Prioritas Tinggi</span>
+            <h3>Pembayaran UKT</h3>
+            <p>Verifikasi status pembayaran tersinkron dengan hak akses KRS.</p>
+          </div>
+          <div class="feature-pill">
+            <span class="tag tag-sedang">Prioritas Sedang</span>
+            <h3>Jadwal &amp; Presensi</h3>
+            <p>Jadwal kuliah dan pencatatan kehadiran digital.</p>
+          </div>
+          <div class="feature-pill">
+            <span class="tag tag-sedang">Prioritas Sedang</span>
+            <h3>Login &amp; Hak Akses</h3>
+            <p>Setiap peran hanya mengakses fitur sesuai tanggung jawabnya.</p>
+          </div>
+          <div class="feature-pill">
+            <span class="tag tag-sedang">Prioritas Sedang</span>
+            <h3>Dashboard &amp; Laporan</h3>
+            <p>Ringkasan data akademik-keuangan untuk staf dan pimpinan.</p>
+          </div>
+          <div class="feature-pill">
+            <span class="tag tag-sedang">Teknologi</span>
+            <h3>Python — Django/Flask</h3>
+            <p>MVC/MVT, keamanan bawaan, dan ORM untuk pengelolaan data.</p>
+          </div>
+          <div class="feature-pill">
+            <span class="tag tag-sedang">Metode</span>
+            <h3>Waterfall</h3>
+            <p>Requirements → Design → Implementation → Testing → Deployment → Maintenance.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <span>© 2026 Kelompok 1 — Sistem Informasi Akademik Terintegrasi, Universitas Muhammadiyah Maumere</span>
+        <span class="mono">Prototipe demo · data dummy</span>
+      </footer>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- VIEW 2: LOGIN (form sungguhan: pilih peran + username/password) -->
+    <!-- ============================================================ -->
+    <div id="view-login" class="view">
+      <div class="nav">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div>
+            <div class="brand-name">SIAKAD Terintegrasi</div>
+            <div class="brand-sub">Univ. Muhammadiyah Maumere</div>
+          </div>
+        </div>
+        <button class="btn-ghost" onclick="goTo('view-landing')">← Kembali</button>
+      </div>
+
+      <div class="login-wrap">
+        <div>
+          <div class="section-head" style="margin-bottom:20px;">
+            <div class="eyebrow">Langkah 1</div>
+            <h2 style="font-size:20px;">Pilih peran Anda</h2>
+          </div>
+          <div class="role-tabs" id="role-tabs"></div>
+        </div>
+
+        <div class="login-form-card">
+          <div class="lf-role" id="lf-role-label">Mahasiswa</div>
+          <h2>Masuk ke akun Anda</h2>
+          <p class="lf-hint">Masukkan username dan password untuk melanjutkan ke dashboard.</p>
+
+          <form id="login-form" novalidate>
+            <div class="field" id="field-username">
+              <label for="login-username">Username / NIM</label>
+              <input type="text" id="login-username" autocomplete="username" placeholder="contoh: nurmaini" />
+              <div class="err">Username wajib diisi.</div>
+            </div>
+            <div class="field" id="field-password">
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" autocomplete="current-password" placeholder="••••••••" />
+              <div class="err">Password wajib diisi.</div>
+            </div>
+            <div class="err" id="login-error-msg" style="display:none; margin:-6px 0 14px;"></div>
+            <button type="submit" class="btn-primary login-submit">Masuk</button>
+          </form>
+
+          <div class="login-demo">
+            <strong>Kredensial demo untuk peran ini</strong><br />
+            Username: <span class="mono" id="lf-demo-user">—</span> · Password:
+            <span class="mono" id="lf-demo-pass">—</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- VIEW 3: APP SHELL (dashboards)                                -->
+    <!-- ============================================================ -->
+    <div id="view-app" class="view">
+      <div class="app">
+        <div class="sidebar-overlay" id="sidebar-overlay" onclick="closeSidebar()"></div>
+        <div class="sidebar" id="sidebar">
+          <div class="brand">
+            <div class="brand-mark">M</div>
+            <div>
+              <div class="brand-name">SIAKAD</div>
+              <div class="brand-sub">UM Maumere</div>
+            </div>
+          </div>
+          <div class="side-role">
+            <div class="who" id="side-who">—</div>
+            <div class="role-tag" id="side-role-tag">—</div>
+          </div>
+          <div class="side-nav" id="side-nav"></div>
+          <button class="logout-btn" onclick="logout()">← Keluar</button>
+        </div>
+        <div class="main">
+          <div class="topbar">
+            <div class="topbar-left">
+              <button class="menu-toggle" onclick="toggleSidebar()" aria-label="Buka menu">☰</button>
+              <h2 id="topbar-title">Dashboard</h2>
+            </div>
+            <div class="date" id="topbar-date"></div>
+          </div>
+          <div class="content" id="app-content"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast">
+      <span class="dot"></span><span id="toast-text">Tersimpan.</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
